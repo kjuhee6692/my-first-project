@@ -1,6 +1,6 @@
 # my-first-project
 
-A simple Python utillity for greeting users.
+A simple Python utility for greeting users.
 
 ## Usage
 
@@ -10,6 +10,6 @@ from greet import greet
 print(greet("Alice"))  # Hello, Alice!
 ```
 
-## Instalation
+## Installation
 
-No external dependancies required. Python 3.8+ recommended.
+No external dependencies required. Python 3.8+ recommended.
